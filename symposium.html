@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>비논문 학술대회 — 서정호 교수 대학원랩</title>
+<meta name="application-name" content="서정호 교수 대학원랩">
+<meta name="apple-mobile-web-app-title" content="서정호 교수 대학원랩">
+<meta property="og:site_name" content="서정호 교수 대학원랩">
+<meta name="theme-color" content="#2440d8">
+<link rel="icon" href="assets/favicon.svg?v=20261106n" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.ico?v=20261106n" sizes="any">
+<link rel="icon" href="assets/favicon-32.png?v=20261106n" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-16.png?v=20261106n" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=20261106n" sizes="180x180">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=20261113pp">
+</head><body class="grad">
+<nav class="nav" id="nav"><div class="wrap g12">
+  <a href="./" class="logo"><i></i><span class="logo-text"><span class="notranslate" translate="no">Text Lab. <span class="logo-911">911</span></span><span class="logo-place">서정호 교수 대학원연구실</span></span></a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false"><span aria-hidden="true"></span></button>
+  <!-- 본 연구소 사이트(textlab911.com) 개편·공개 전까지 개발도구·교수 소개·제작 Works·연구·저서·연구개발·연락 GNB는 연결하지 않음 -->
+      <ul>
+    <li><a href="./">대학원 지도</a></li>
+    <li class="notranslate" translate="no"><a href="about.html">교수 소개</a></li>
+    <li class="has-sub"><a href="members.html">연구자들</a><ul class="sub"><li><a href="members.html#people-current">재학생</a></li><li><a href="members.html#people-alumni">졸업생</a></li></ul></li>
+    <li><a href="graduation.html">졸업 방식</a></li>
+    <li><a href="theses.html">지도학생 논문</a></li>
+    <li><a href="symposium.html" class="active">비논문 학술대회</a></li>
+    <li><a href="methods.html">연구방법 가이드</a></li>
+  </ul></div></nav>
+<main class="page">
+  <header class="page-hero">
+    <p class="page-kicker">Non-thesis conference</p>
+    <h1>비논문 학술대회</h1>
+    <p class="lead">서정호 교수 지도학생의 학기별 비논문 학술대회 발표 기록입니다.</p>
+  </header>
+  <div id="out"></div>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기"><div class="bar"><span id="lbN"></span><button class="x" id="lbX" aria-label="닫기">×</button></div><div class="stage"><button class="nv pv" id="lbP" aria-label="이전 사진">←</button><img id="lbI" alt=""><button class="nv nx" id="lbNx" aria-label="다음 사진">→</button></div><div class="info" id="lbInfo"></div></div>
+<footer class="site-foot"><div class="wrap foot-inner">
+  <span class="foot-brand notranslate" translate="no">© Text Lab. 911</span>
+  <span class="foot-note notranslate" translate="no">Produced by Prof. Jungho Suh / <a href="mailto:hoseo@gachon.ac.kr">hoseo@gachon.ac.kr</a></span>
+</div></footer>
+<style>
+.sym-head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.sym-date{font-family:var(--mono);font-size:13px;color:var(--mute);font-weight:400}
+.sym-row{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
+.sym-main{display:flex;flex-direction:column;gap:10px;min-width:0}
+.sym-photo{margin:0;border-radius:var(--radius);overflow:hidden;background:var(--frame);aspect-ratio:4/3;cursor:zoom-in;box-shadow:var(--shadow-sm)}
+.sym-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease),filter .4s}
+.sym-photo:hover img{transform:scale(1.045);filter:brightness(.92)}
+.sym-kw{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+@media(max-width:900px){.sym-row{grid-template-columns:1fr}.sym-photo{max-width:560px}}
+</style>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sid=n=>'s-'+n.toLowerCase().replace(/[^a-z0-9가-힣]+/g,'-');
+const flagH=s=>s.cc?`<img class="flag" src="assets/flags/${esc(s.cc)}.svg" width="18" height="18" alt="" title="${esc(s.nationality||'')}" aria-label="${esc(s.nationality||'')}" loading="lazy" decoding="async">`:'';
+const nameH=s=>`<span class="name-line">${flagH(s)}<span class="nm notranslate" translate="no">${esc(s.name)}</span>${s.name_ko&&s.name_ko!==s.name?`<span class="ko notranslate" translate="no">${esc(s.name_ko)}</span>`:''}</span>`;
+const row=(p,i)=>`<article class="th-row sym-row" id="${sid(p.name)}"><div class="sym-main"><div>${nameH(p)}</div><div class="tags"><span class="tag ${p.course==='박사'?'phd':'msc'}">${esc(p.course)}</span><span class="tag method">${esc(p.kind)}</span></div><div class="ti notranslate" translate="no">${esc(p.title)}</div>${p.title_en?`<div class="ti-en notranslate" translate="no">${esc(p.title_en)}</div><div class="ti-o notranslate" translate="no">원문: ${esc(p.title)}</div>`:''}<div class="ab">${esc(p.summary)}</div>${p.keywords&&p.keywords.length?`<div class="sym-kw">${p.keywords.map(k=>`<span class="chip">${esc(k)}</span>`).join('')}</div>`:''}</div>${p.photo?`<figure class="sym-photo" data-i="${i}" tabindex="0"><img src="${esc(p.photo)}" alt="${esc(p.name_ko||p.name)} 발표 사진" loading="lazy" decoding="async"></figure>`:''}</article>`;
+let PH=[];
+fetch('assets/symposium.json').then(r=>r.json()).then(j=>{
+  let h='';
+  for(const ev of j.events){
+    h+=`<section id="ev-${esc(ev.id)}"><h2 class="sym-head">${esc(ev.title)} <span class="sym-date notranslate" translate="no">${esc(ev.date)}</span></h2><div class="stack">`;
+    for(const p of ev.presentations){ if(p.photo) PH.push({src:p.photo,name:p.name,name_ko:p.name_ko,title:p.title,event:ev.title}); h+=row(p,PH.length-1); }
+    h+='</div></section>';
+  }
+  out.innerHTML=h;
+  if(window.TL_LANG) TL_LANG.afterContent();
+  if(location.hash){const el=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(el){el.scrollIntoView({block:'center'});el.classList.add('jump')}}
+});
+let cur=0;
+const show=i=>{cur=(i+PH.length)%PH.length;const p=PH[cur];lbI.src=p.src;lbI.alt=`${p.name_ko||p.name} 발표 사진`;lbN.textContent=`${cur+1} / ${PH.length}`;lbInfo.innerHTML=`<span><b class="notranslate" translate="no">${esc(p.name)}</b></span><p>${esc(p.title)}</p>`;};
+const open=i=>{show(i);lb.classList.add('on');document.body.style.overflow='hidden';lbX.focus();};
+const close=()=>{lb.classList.remove('on');document.body.style.overflow='';};
+document.addEventListener('click',e=>{const f=e.target.closest('.sym-photo');if(f)open(+f.dataset.i)});
+document.addEventListener('keydown',e=>{const f=e.target.closest&&e.target.closest('.sym-photo');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+f.dataset.i)}});
+lbP.onclick=e=>{e.stopPropagation();show(cur-1)};lbNx.onclick=e=>{e.stopPropagation();show(cur+1)};lbX.onclick=close;
+lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('stage'))close()};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+(function(){
+  var nav=document.getElementById('nav'), mb=document.getElementById('menuBtn');
+  if(mb) mb.onclick=function(){var open=nav.classList.toggle('open');mb.setAttribute('aria-expanded',open?'true':'false');mb.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기');};
+  var onScroll=function(){if(!nav)return;nav.classList.toggle('scrolled', window.scrollY>8);};
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+})();
+</script>
+<script src="assets/lang.js?v=20261106y"></script>
+</body></html>

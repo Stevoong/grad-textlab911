@@ -250,10 +250,11 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;min-width:680px}
 .t a.nm{color:inherit;border-bottom:1px dashed var(--line2);font-weight:600}
 .t a.nm:hover{color:var(--cerulean);border-color:var(--cerulean)}
 .chip{display:inline-block;font-family:var(--mono);font-size:11.5px;padding:2px 8px;margin:2px 4px 2px 0;border-radius:var(--radius-pill);background:var(--acc-soft);border:1px solid rgba(36,64,216,.18);color:var(--navy);white-space:nowrap}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
 @media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:12px}}
 @media(max-width:560px){.gal{grid-template-columns:1fr;gap:10px}}
 .gal figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;cursor:zoom-in;background:var(--frame);aspect-ratio:4/3;box-shadow:var(--shadow-sm)}
+.gal figure.is-portrait{aspect-ratio:9/16;grid-row:span 2}
 .gal img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease),filter .4s}
 .gal img.ld{opacity:1}
 .gal figure:hover img{transform:scale(1.045);filter:brightness(.92)}

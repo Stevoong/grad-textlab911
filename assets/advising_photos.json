@@ -92,6 +92,7 @@
  },
  {
   "src": "assets/photos/activity-14.jpg",
+  "title": "비논문 학술대회",
   "date": "2026년 12월 10일",
   "course": "",
   "place": "",
@@ -99,6 +100,7 @@
  },
  {
   "src": "assets/photos/activity-15.jpg",
+  "title": "비논문 학술대회",
   "date": "2026년 12월 10일",
   "course": "",
   "place": "",
@@ -106,9 +108,74 @@
  },
  {
   "src": "assets/photos/activity-16.jpg",
+  "title": "비논문 학술대회",
   "date": "2026년 12월 10일",
   "course": "",
   "place": "",
   "caption": "2026년 2학기 비논문 학술대회 후 단체 사진"
+ },
+ {
+  "src": "assets/photos/activity-17.jpg",
+  "title": "KBS 한국방송 견학",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도 KBS",
+  "caption": "KBS 한국방송 견학 필드트립 야외 광장 단체 사진"
+ },
+ {
+  "src": "assets/photos/activity-18.jpg",
+  "title": "KBS 한국방송 견학",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도",
+  "caption": "여의도 광장에서 석양과 열기구를 배경으로 기념 촬영하는 학생들"
+ },
+ {
+  "src": "assets/photos/activity-19.jpg",
+  "title": "KBS 한국방송 견학",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도",
+  "caption": "여의도 파크원·도심 스카이라인을 배경으로 서로 사진을 찍어 주는 학생들"
+ },
+ {
+  "src": "assets/photos/activity-20.jpg",
+  "title": "KBS 한국방송 견학",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도 KBS",
+  "caption": "KBS 본관 앞 'KBS' 조형물과 벽화 앞에서 찍은 필드트립 단체 사진"
+ },
+ {
+  "src": "assets/photos/activity-21.jpg",
+  "title": "KBS 한국방송 견학",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도 KBS",
+  "caption": "KBS 견학 중 전시 공간 앞에서 포즈를 취한 학생들"
+ },
+ {
+  "src": "assets/photos/activity-22.jpg",
+  "title": "더현대 서울 방문·식사",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도 더현대 서울",
+  "caption": "여의도 더현대 서울 팝업 스토어 방문 후 수제 햄버거 식사 자리"
+ },
+ {
+  "src": "assets/photos/activity-23.jpg",
+  "title": "더현대 서울 방문·식사",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도 더현대 서울",
+  "caption": "여의도 더현대 서울에서 수제 햄버거를 함께 즐기는 학생들"
+ },
+ {
+  "src": "assets/photos/activity-24.jpg",
+  "title": "더현대 서울 방문·식사",
+  "date": "2026년 11월 25일",
+  "course": "",
+  "place": "여의도 더현대 서울",
+  "caption": "여의도 더현대 서울 팝업 스토어 방문 후 수제 햄버거 식사 모임"
  }
 ]

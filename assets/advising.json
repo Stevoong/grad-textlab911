@@ -1,6 +1,6 @@
 {
   "source": "Google Sheet: 가천대학교 대학원 논문 지도 현황 / 지도학생 목록",
-  "generated_at": "2026-11-05T21:00+09:00",
+  "generated_at": "2026-12-13T00:00+09:00",
   "advisor_email": "hoseo@gachon.ac.kr",
   "current": [
     {
@@ -81,21 +81,6 @@
       "photo": "assets/avatars/le-thi-hong-ha.jpg"
     },
     {
-      "name": "VU TIEU TRUC",
-      "name_ko": "우쭉",
-      "course": "석사",
-      "method": "비논문",
-      "advising": [
-        "2026-06-15"
-      ],
-      "final": [],
-      "no": "6",
-      "cc": "vn",
-      "nationality": "베트남",
-      "entry_yy": "25",
-      "photo": "assets/avatars/vu-tieu-truc.jpg"
-    },
-    {
       "name": "VU THI LINH",
       "name_ko": "린",
       "course": "석사",
@@ -107,48 +92,6 @@
       "nationality": "베트남",
       "entry_yy": "25",
       "photo": "assets/avatars/vu-thi-linh.jpg"
-    },
-    {
-      "name": "LE THI THU HIEN",
-      "name_ko": "히엔",
-      "course": "석사",
-      "method": "비논문",
-      "advising": [],
-      "final": [],
-      "no": "8",
-      "cc": "vn",
-      "nationality": "베트남",
-      "entry_yy": "25",
-      "photo": "assets/avatars/le-thi-thu-hien.jpg"
-    },
-    {
-      "name": "PHAM NGOC ANH",
-      "name_ko": "아잉",
-      "course": "석사",
-      "method": "비논문",
-      "advising": [
-        "2026-03-15",
-        "2026-03-20"
-      ],
-      "final": [],
-      "no": "9",
-      "cc": "vn",
-      "nationality": "베트남",
-      "entry_yy": "25",
-      "photo": "assets/avatars/pham-ngoc-anh.jpg"
-    },
-    {
-      "name": "NGUYEN VIET TRUNG",
-      "name_ko": "쭝",
-      "course": "석사",
-      "method": "비논문",
-      "advising": [],
-      "final": [],
-      "no": "10",
-      "cc": "vn",
-      "nationality": "베트남",
-      "entry_yy": "25",
-      "photo": "assets/avatars/nguyen-viet-trung.jpg"
     },
     {
       "name": "JARGALAN BOLORTUYA",
@@ -649,6 +592,75 @@
       "nationality": "베트남",
       "entry_yy": "24",
       "photo": "assets/avatars/nguyen-kim-ngoc.jpg"
+    },
+    {
+      "name": "LE THI THU HIEN",
+      "name_ko": "히엔",
+      "course": "석사",
+      "method": "비논문",
+      "advising": [],
+      "final": [
+        "2026-12-10"
+      ],
+      "grad_year": "2027",
+      "grad_note": "2027년 2월 졸업",
+      "cc": "vn",
+      "nationality": "베트남",
+      "entry_yy": "25",
+      "photo": "assets/avatars/le-thi-thu-hien.jpg"
+    },
+    {
+      "name": "PHAM NGOC ANH",
+      "name_ko": "아잉",
+      "course": "석사",
+      "method": "비논문",
+      "advising": [
+        "2026-03-15",
+        "2026-03-20"
+      ],
+      "final": [
+        "2026-12-10"
+      ],
+      "grad_year": "2027",
+      "grad_note": "2027년 2월 졸업",
+      "cc": "vn",
+      "nationality": "베트남",
+      "entry_yy": "25",
+      "photo": "assets/avatars/pham-ngoc-anh.jpg"
+    },
+    {
+      "name": "NGUYEN VIET TRUNG",
+      "name_ko": "쭝",
+      "course": "석사",
+      "method": "비논문",
+      "advising": [],
+      "final": [
+        "2026-12-10"
+      ],
+      "grad_year": "2027",
+      "grad_note": "2027년 2월 졸업",
+      "cc": "vn",
+      "nationality": "베트남",
+      "entry_yy": "25",
+      "photo": "assets/avatars/nguyen-viet-trung.jpg"
+    },
+    {
+      "name": "VU TIEU TRUC",
+      "name_ko": "우쭉",
+      "course": "석사",
+      "method": "비논문",
+      "advising": [
+        "2026-06-15"
+      ],
+      "final": [
+        "2026-12-10"
+      ],
+      "grad_year": "2027",
+      "grad_note": "2027년 2월 졸업",
+      "cc": "vn",
+      "nationality": "베트남",
+      "entry_yy": "25",
+      "photo": "assets/avatars/vu-tieu-truc.jpg"
     }
   ]
 }

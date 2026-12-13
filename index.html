@@ -14,7 +14,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="stylesheet" href="assets/style.css?v=20261213a">
+<link rel="stylesheet" href="assets/style.css?v=20261213h">
 </head><body class="grad">
 <nav class="nav" id="nav"><div class="wrap g12">
   <a href="./" class="logo"><i></i><span class="logo-text"><span class="notranslate" translate="no">Text Lab. <span class="logo-911">911</span></span><span class="logo-place">서정호 교수 대학원연구실</span></span></a>
@@ -28,6 +28,7 @@
     <li><a href="theses.html">지도학생 논문</a></li>
     <li><a href="symposium.html">비논문 학술대회</a></li>
     <li><a href="methods.html">연구방법 가이드</a></li>
+    <li><a href="#photos">갤러리</a></li>
   </ul></div></nav>
 
 <div class="hero-carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="연구실 대문 사진">
@@ -127,6 +128,16 @@ fetch('assets/advising.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   tGrad.innerHTML=head('<th>졸업</th>')+j.graduates.map(r=>row(r,`<td>${esc(r.grad_note||r.grad_year)}</td>`)).join('');
   nCur.textContent=`${j.current.length}명`;nGrad.textContent=`${j.graduates.length}명`;
   meta.textContent=`데이터 갱신: ${j.generated_at}`;
+  // Tables above #photos arrive after the first fragment scroll. Re-align once
+  // they (and webfonts) have changed the layout.
+  (function alignPhotos(){
+    if(location.hash!=='#photos') return;
+    var ph=document.getElementById('photos');
+    if(ph) ph.scrollIntoView({block:'start'});
+  })();
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){
+    if(location.hash==='#photos'){var ph=document.getElementById('photos');if(ph) ph.scrollIntoView({block:'start'});}
+  });
   if(window.TL_LANG) TL_LANG.afterContent();
 });
 fetch('assets/advising_photos.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]).then(ps=>{
@@ -152,6 +163,13 @@ fetch('assets/advising_photos.json',{cache:'no-store'}).then(r=>r.json()).catch(
 (function(){
   var nav=document.getElementById('nav'), mb=document.getElementById('menuBtn');
   if(mb) mb.onclick=function(){var open=nav.classList.toggle('open');mb.setAttribute('aria-expanded',open?'true':'false');mb.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기');};
+  if(nav) nav.addEventListener('click',function(e){
+    var a=e.target.closest('a'); if(!a||!nav.contains(a)) return;
+    var href=a.getAttribute('href')||'';
+    if(href.charAt(0)!=='#' && href.indexOf('./#')!==0) return;
+    nav.classList.remove('open');
+    if(mb){mb.setAttribute('aria-expanded','false');mb.setAttribute('aria-label','메뉴 열기');}
+  });
   var onScroll=function(){if(!nav)return;nav.classList.toggle('scrolled', window.scrollY>8);};
   onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
 })();

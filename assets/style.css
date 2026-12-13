@@ -113,6 +113,16 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-.025em;line-height:1.15;text-wrap:ba
 .nav.open .menu-btn span{background:transparent}
 .nav.open .menu-btn span::before{top:0;transform:rotate(45deg)}
 .nav.open .menu-btn span::after{top:0;transform:rotate(-45deg)}
+/* Eight labels plus the language control need the free columns beside the short logo.
+   Right alignment still comes from the first item's auto margin. Below 1024px the
+   original gap clips the last label, so only that range is tightened. */
+@media(min-width:901px){
+  .logo{grid-column:1/4;position:relative;z-index:2}
+  .nav .wrap>ul{grid-column:4/13}
+}
+@media(min-width:901px) and (max-width:1023px){
+  .nav .wrap>ul{gap:8px}
+}
 
 /* ---- image placeholder frames (flat) ---- */
 .frame{position:relative;background:var(--frame);overflow:hidden;isolation:isolate}
@@ -187,6 +197,7 @@ body.grad{background:var(--bg)}
 .page .lead{color:var(--ink2);margin:14px 0 0;max-width:none;width:100%;word-break:keep-all;line-height:1.7;font-size:16.5px}
 .page .hero-actions{margin:18px 0 0;display:flex;flex-wrap:wrap;gap:10px}
 .page section{margin:40px 0 0}
+#photos{scroll-margin-top:90px}
 .page section>h2,.sec-title{font-size:21px;font-weight:600;margin:0 0 16px;display:flex;gap:10px;align-items:baseline;word-break:keep-all;color:var(--navy)}
 .page section>h2 b,.sec-title b{font-family:var(--mono);font-size:12px;color:var(--cerulean);font-weight:500;letter-spacing:.04em}
 .page section>h2 .n,.sec-title .n{font-family:var(--mono);font-size:13px;color:var(--mute);font-weight:400}

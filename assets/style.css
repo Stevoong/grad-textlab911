@@ -250,18 +250,18 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;min-width:680px}
 .t a.nm{color:inherit;border-bottom:1px dashed var(--line2);font-weight:600}
 .t a.nm:hover{color:var(--cerulean);border-color:var(--cerulean)}
 .chip{display:inline-block;font-family:var(--mono);font-size:11.5px;padding:2px 8px;margin:2px 4px 2px 0;border-radius:var(--radius-pill);background:var(--acc-soft);border:1px solid rgba(36,64,216,.18);color:var(--navy);white-space:nowrap}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:12px}}
 @media(max-width:560px){.gal{grid-template-columns:1fr;gap:10px}}
 .gal figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;cursor:zoom-in;background:var(--frame);aspect-ratio:4/3;box-shadow:var(--shadow-sm)}
-.gal figure.is-portrait{aspect-ratio:9/16}
 .gal img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;transition:transform .7s var(--ease),filter .4s}
-.gal figure.is-portrait img{object-fit:contain}
+/* 900×1600. Center crops the foreground photographer through the crown; 60% keeps both people and the skyline in the 4:3 frame. */
+.gal img[src$="activity-19.jpg"]{object-position:center 60%}
 .gal img.ld{opacity:1}
 .gal figure:hover img{transform:scale(1.045);filter:brightness(.92)}
 .gal figure::after{content:"↗";position:absolute;right:10px;top:10px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.9);color:var(--ink);font-size:13px;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(-4px);transition:.3s var(--ease)}
 .gal figure:hover::after{opacity:1;transform:none}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 12px 9px;font-size:12.5px;line-height:1.45;color:#fff;background:rgba(15,17,19,.72);word-break:keep-all;overflow-wrap:break-word}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 12px 9px;font-size:12.5px;line-height:1.35;color:#fff;background:rgba(15,17,19,.72);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gal .ph-tile{aspect-ratio:4/3;background:var(--bg2);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:13px;border-radius:var(--radius);border:1px solid var(--line)}
 .lb{position:fixed;inset:0;background:rgba(12,13,15,.97);display:none;z-index:2147483000;color:#fff;touch-action:pan-y}
 .lb.on{display:grid;grid-template-rows:56px 1fr auto}

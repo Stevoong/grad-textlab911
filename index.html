@@ -142,12 +142,13 @@ fetch('assets/advising.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
 });
 fetch('assets/advising_photos.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]).then(ps=>{
   if(!ps||!ps.length){gal.innerHTML=Array(4).fill('<div class="ph-tile">사진 준비 중</div>').join('');return;}
-  const line=p=>[p.course,p.date].filter(Boolean).map(esc).join(' · ');
-  gal.innerHTML=ps.map((p,i)=>`<figure data-i="${i}" tabindex="0"><img src="${esc(p.src)}" alt="${esc(p.caption||p.course||'단체·활동 사진')}" loading="lazy" decoding="async">${line(p)?`<figcaption>${line(p)}</figcaption>`:''}</figure>`).join('');
+  const line=p=>[p.title||p.course,p.date].filter(Boolean).map(esc).join(' · ');
+  const alt=p=>p.caption||p.title||p.course||'단체·활동 사진';
+  gal.innerHTML=ps.map((p,i)=>`<figure data-i="${i}" tabindex="0"><img src="${esc(p.src)}" alt="${esc(alt(p))}" loading="lazy" decoding="async">${line(p)?`<figcaption>${line(p)}</figcaption>`:''}</figure>`).join('');
   gal.querySelectorAll('img').forEach(i=>{if(i.complete&&i.naturalWidth)i.classList.add('ld');else i.addEventListener('load',()=>i.classList.add('ld'))});
   let cur=0;const n=ps.length;
-  const show=i=>{cur=(i+n)%n;const p=ps[cur];lbI.src=p.src;lbI.alt=p.caption||p.course||'단체·활동 사진';lbN.textContent=`${cur+1} / ${n}`;
-    const f=[['날짜',p.date],['수업명',p.course],['장소',p.place]].filter(x=>x[1]).map(x=>`<span><b>${x[0]}</b>${esc(x[1])}</span>`).join('');
+  const show=i=>{cur=(i+n)%n;const p=ps[cur];lbI.src=p.src;lbI.alt=alt(p);lbN.textContent=`${cur+1} / ${n}`;
+    const f=[['제목',p.title],['날짜',p.date],['수업명',p.course],['장소',p.place]].filter(x=>x[1]).map(x=>`<span><b>${x[0]}</b>${esc(x[1])}</span>`).join('');
     lbInfo.innerHTML=f+(p.caption?`<p>${esc(p.caption)}</p>`:'');
     new Image().src=ps[(cur+1)%n].src;};
   const open=i=>{show(i);lb.classList.add('on');document.body.style.overflow='hidden';lbX.focus();};
